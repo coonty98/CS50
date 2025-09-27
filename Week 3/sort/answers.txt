@@ -1,0 +1,11 @@
+sort1 uses: bubble sort
+
+How do you know?: When sorting 50000 sorted numbers, this takes the shortest amount of time.
+
+sort2 uses: merge sort
+
+How do you know?: When sorting 50000 sorted numbers, this is faster than sort3 but slower than sort1.
+
+sort3 uses: selection sort
+
+How do you know?: When sorting 50000 sorted numbers, this takes the longest amount of time.
